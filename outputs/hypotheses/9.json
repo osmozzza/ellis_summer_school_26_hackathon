@@ -1,0 +1,8 @@
+{
+  "category": 2,
+  "confidence": "medium",
+  "reasoning": "No structural_alerts fire for this conjugated distyrylbiphenyl disulfonate, and its nearest_neighbor is at a relatively higher similarity of 0.562 (still label 0), with the remaining neighbors (0.351-0.412) also label 0. The consistent non-toxic label among the most similar training analogs, at a similarity high enough to be informative, likely confounded the model toward the negative prediction (predicted_probability 0.031).",
+  "suggested_fix": "Review whether stilbene-disulfonate analogs in training are correctly labeled, and add positive examples of this scaffold if available.",
+  "smiles": "O=S(=O)([O-])c1ccccc1C=Cc1ccc(-c2ccc(C=Cc3ccccc3S(=O)(=O)[O-])cc2)cc1",
+  "failure_type": "false_negative"
+}

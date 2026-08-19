@@ -1,0 +1,53 @@
+{
+  "smiles": "O=c1n(CC2CO2)c(=O)n(CC2CO2)c(=O)n1CC1CO1",
+  "true_label": 1,
+  "predicted_label": 0,
+  "predicted_probability": 0.0220787730067968,
+  "failure_type": "false_negative",
+  "descriptors": {
+    "molecular_weight": 297.27,
+    "logp": -2.63,
+    "tpsa": 103.59,
+    "num_rings": 4,
+    "num_aromatic_rings": 1,
+    "num_h_donors": 0,
+    "num_h_acceptors": 6,
+    "num_rotatable_bonds": 6
+  },
+  "structural_alerts": {
+    "michael_acceptor": false,
+    "epoxide": true,
+    "aromatic_nitro": false,
+    "aromatic_amine": false,
+    "quinone": false,
+    "acyl_halide": false,
+    "hydrazine": false
+  },
+  "nearest_neighbors": [
+    {
+      "smiles": "OCC1CO1",
+      "label": 0,
+      "similarity": 0.348
+    },
+    {
+      "smiles": "BrCC1CO1",
+      "label": 0,
+      "similarity": 0.348
+    },
+    {
+      "smiles": "CCC1CO1",
+      "label": 0,
+      "similarity": 0.348
+    },
+    {
+      "smiles": "ClCC1CO1",
+      "label": 0,
+      "similarity": 0.348
+    },
+    {
+      "smiles": "O=c1n(CCO)c(=O)n(CCO)c(=O)n1CCO",
+      "label": 0,
+      "similarity": 0.32
+    }
+  ]
+}

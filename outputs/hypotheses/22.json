@@ -1,0 +1,8 @@
+{
+  "category": 5,
+  "confidence": "medium",
+  "reasoning": "tpsa of 7.12 is one of the lowest values in the entire evidence set, combined with a relatively high molecular_weight of 365.55 and logp of 5.7 -- an unusual profile for a charged (quaternary-nitrogen) dye-like molecule, which would normally be expected to carry more polar surface area. All five nearest_neighbors are at low similarity (0.266-0.305), label 0.",
+  "suggested_fix": "Add more cationic dye/cyanine-like structures with low TPSA but high lipophilicity to the training set.",
+  "smiles": "CCN1C(=CC=Cc2sc3ccccc3[n+]2CC)Sc2ccccc21",
+  "failure_type": "false_negative"
+}

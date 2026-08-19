@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "Both michael_acceptor and aromatic_amine alerts correctly fire, consistent with the true label of 1, and the single nearest_neighbor (similarity 0.352) does share that label, but the remaining four neighbors drop to low similarity (0.231-0.262) and are label 0. Overall similarity to training data is low across the board (max 0.352), suggesting this acrylamide-quinazoline chemotype is only thinly represented despite having the right alerts.",
+  "suggested_fix": "Add more acrylamide-substituted quinazoline/aniline kinase-inhibitor-like examples to training to reinforce the existing alerts.",
+  "smiles": "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+  "failure_type": "false_negative"
+}

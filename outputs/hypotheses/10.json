@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "The michael_acceptor alert correctly fires for this vinylogous sultam-anilide, but all five nearest_neighbors are at low similarity (0.357-0.385) and uniformly label 0, indicating the training set has little coverage of this particular sulfone-heterocycle chemotype despite the correct alert.",
+  "suggested_fix": "Expand training coverage of cyclic sulfone/sultam Michael-acceptor scaffolds similar to this one.",
+  "smiles": "CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1",
+  "failure_type": "false_negative"
+}

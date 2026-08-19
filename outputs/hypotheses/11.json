@@ -1,0 +1,8 @@
+{
+  "category": 5,
+  "confidence": "high",
+  "reasoning": "This molecule's molecular_weight of 807.89 and tpsa of 224.45 are among the most extreme values in this evidence set, far outside the range of a typical small-molecule Tox21 entry, and correspondingly all five nearest_neighbors have very low similarity (0.192-0.202). A GNN pretrained mostly on smaller molecules would reasonably struggle with a graph this large and polar.",
+  "suggested_fix": "Include more high-molecular-weight, high-TPSA natural-product-like structures in training, or apply a size-aware pooling strategy in the GNN.",
+  "smiles": "CC(=O)O[C@@]12CO[C@@H]1C[C@H](O)[C@@]1(C)C(=O)[C@H](O)C3=C(C)[C@@H](OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)c4ccccc4)C[C@@](O)([C@@H](OC(=O)c4ccccc4)[C@@H]12)C3(C)C",
+  "failure_type": "false_negative"
+}

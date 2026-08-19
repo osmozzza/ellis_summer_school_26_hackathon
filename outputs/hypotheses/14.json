@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "The boronic acid warhead in this dipeptide boronate is not captured by any of the seven listed structural_alerts, and all five nearest_neighbors are at low-to-moderate similarity (0.315-0.419) and uniformly label 0, suggesting this reactive boron-containing chemotype is poorly represented in training.",
+  "suggested_fix": "Add a boronic-acid/boronate-ester structural alert and more boron-containing reactive compounds to the training set.",
+  "smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",
+  "failure_type": "false_negative"
+}

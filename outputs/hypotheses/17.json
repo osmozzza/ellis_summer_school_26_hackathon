@@ -1,0 +1,8 @@
+{
+  "category": 2,
+  "confidence": "medium",
+  "reasoning": "The aromatic_amine alert correctly fires for this purine-thione, consistent with the true label of 1, but the single nearest_neighbor at a meaningfully higher similarity (0.421) is label 0, while the remaining neighbors drop to low similarity (0.268-0.278). The closest training analog being non-toxic despite the shared alert likely confounded the prediction (predicted_probability 0.054).",
+  "suggested_fix": "Verify the label of the closest (0.421-similarity) non-toxic neighbor and consider whether purine-thione toxicity depends on substitution details not captured by the current alert set.",
+  "smiles": "Nc1nc2nc[nH]c2c(=S)[nH]1",
+  "failure_type": "false_negative"
+}

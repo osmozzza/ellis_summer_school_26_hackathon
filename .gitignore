@@ -1,0 +1,5 @@
+*_pre_trained.pth
+data/raw/*.bin
+data/raw/*.csv.gz
+__pycache__/
+*.pyc

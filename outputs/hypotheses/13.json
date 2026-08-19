@@ -1,0 +1,8 @@
+{
+  "category": 2,
+  "confidence": "medium",
+  "reasoning": "No structural_alerts fire for this adenine-nucleoside/tyrosinamide conjugate, and four of the five nearest_neighbors (similarity 0.353-0.408) are label 0, with only one (0.39) matching the true label of 1. The moderate-similarity, mostly-opposite-label local neighborhood likely biased the model toward the confident negative prediction (predicted_probability 0.038).",
+  "suggested_fix": "Add more positive (toxic) examples of nucleoside-amino-acid conjugates similar to this one so the local neighborhood is not dominated by non-toxic analogs.",
+  "smiles": "COc1ccc(C[C@H](N)C(=O)N[C@@H]2[C@@H](CO)O[C@@H](n3cnc4c(N(C)C)ncnc43)[C@@H]2O)cc1",
+  "failure_type": "false_negative"
+}

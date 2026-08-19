@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "No structural_alerts fire for this polyhydroxylated fused-ring pigment despite its quinonoid-like character, and all five nearest_neighbors are at low similarity (0.222-0.292), with only the closest (0.292) matching the true label of 1. The predicted_probability of 0.297, while still below the 0.5 threshold, is notably higher than most other false negatives in this set, suggesting the model captured a weak signal but had too little similar training data to push past the threshold.",
+  "suggested_fix": "Add a quinone/polyphenolic-fused-ring alert variant that catches this pigment class, and include more similar natural pigments in training.",
+  "smiles": "Cc1cc(O)c2c3c4c(cc(O)c13)C(C)(C)C(=O)c1c(O)cc(O)c(c1-4)C2=O",
+  "failure_type": "false_negative"
+}

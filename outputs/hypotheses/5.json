@@ -1,0 +1,8 @@
+{
+  "category": 5,
+  "confidence": "medium",
+  "reasoning": "molecular_weight of 719.92 and num_rotatable_bonds of 20 are extreme outliers compared to the rest of this evidence set (most molecules are under 500 Da and under 10 rotatable bonds), and tpsa is high at 158.47 -- a profile far more like a peptide/peptidomimetic than a typical small-molecule Tox21 entry. The epoxide alert fires correctly, but all nearest_neighbors are low-similarity (0.287-0.351) label-0, and it is plausible the GNN's message passing degrades on unusually large, flexible graphs like this one.",
+  "suggested_fix": "Ensure the training set includes peptide-like/large flexible toxicants so the model generalizes to high molecular-weight, high-rotatable-bond structures.",
+  "smiles": "CC(C)C[C@H](NC(=O)[C@H](CCc1ccccc1)NC(=O)CN1CCOCC1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(C)C)C(=O)[C@@]1(C)CO1",
+  "failure_type": "false_negative"
+}

@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "high",
+  "reasoning": "This compound carries both michael_acceptor and quinone alerts, both classic toxicity-associated motifs, but all five nearest_neighbors are at very low similarity (0.198-0.226), with four of five being label 0. The combination of correct alerts but essentially no similar training example explains the highly confident false negative (predicted_probability 0.031).",
+  "suggested_fix": "Add more quinone/michael-acceptor-bearing fused-ring alkylating agents to training data to reinforce these alerts with real examples.",
+  "smiles": "CO[C@@]12[C@H](COC(N)=O)C3=C(C(=O)C(C)=C(N)C3=O)N1C[C@@H]1N[C@@H]12",
+  "failure_type": "false_negative"
+}

@@ -1,0 +1,53 @@
+{
+  "smiles": "C[n+]1c2cc(N)ccc2cc2ccc(N)cc21.Nc1ccc2cc3ccc(N)cc3nc2c1",
+  "true_label": 1,
+  "predicted_label": 0,
+  "predicted_probability": 0.4963820874691009,
+  "failure_type": "false_negative",
+  "descriptors": {
+    "molecular_weight": 433.54,
+    "logp": 4.53,
+    "tpsa": 120.85,
+    "num_rings": 6,
+    "num_aromatic_rings": 6,
+    "num_h_donors": 4,
+    "num_h_acceptors": 5,
+    "num_rotatable_bonds": 0
+  },
+  "structural_alerts": {
+    "michael_acceptor": false,
+    "epoxide": false,
+    "aromatic_nitro": false,
+    "aromatic_amine": true,
+    "quinone": false,
+    "acyl_halide": false,
+    "hydrazine": false
+  },
+  "nearest_neighbors": [
+    {
+      "smiles": "Nc1ccc2cc3ccc(N)cc3nc2c1",
+      "label": 1,
+      "similarity": 0.667
+    },
+    {
+      "smiles": "Nc1ccc2cc3ccccc3cc2c1",
+      "label": 1,
+      "similarity": 0.364
+    },
+    {
+      "smiles": "Nc1ccc2ccccc2c1",
+      "label": 0,
+      "similarity": 0.333
+    },
+    {
+      "smiles": "Cc1ccc(N)cc1C",
+      "label": 0,
+      "similarity": 0.303
+    },
+    {
+      "smiles": "Cc1ccc(N)cc1N",
+      "label": 0,
+      "similarity": 0.294
+    }
+  ]
+}

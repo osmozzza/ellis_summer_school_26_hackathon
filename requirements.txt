@@ -1,0 +1,14 @@
+# Install torch first from the CPU wheel index (see README.md) -- these
+# versions are pinned because dgl 2.2.1's precompiled Windows graphbolt
+# extension only ships prebuilt against specific torch releases, and
+# newer numpy/torchdata break dgl's C++ bindings / graphbolt import.
+torch==2.3.0
+numpy<2
+torchdata==0.7.1
+pyyaml
+dgl==2.2.1
+dgllife
+rdkit
+pandas
+scikit-learn
+anthropic

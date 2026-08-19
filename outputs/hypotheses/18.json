@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "high",
+  "reasoning": "As with the closely related vinylsulfonamide elsewhere in this evidence set, no structural_alerts fire despite the conjugated vinyl-sulfonamide electrophile, and all five nearest_neighbors are at very low similarity (0.221-0.238). This is a clear case of a chemotype essentially absent from training.",
+  "suggested_fix": "Add a Michael-acceptor-type alert for vinylsulfonamides and include more halogenated thiophene-sulfonamide examples in training.",
+  "smiles": "O=C(NS(=O)(=O)/C=C/c1cccs1)c1ccc(F)cc1Br",
+  "failure_type": "false_negative"
+}

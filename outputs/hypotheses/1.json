@@ -1,0 +1,8 @@
+{
+  "category": 6,
+  "confidence": "low",
+  "reasoning": "The evidence is mixed: the single nearest neighbor (similarity 0.353) shares the true label of 1, but the next four neighbors (similarity 0.306-0.333) are all label 0, and none of the structural_alerts fired for this sulfonated indanedione. With predicted_probability of 0.017 the model was confidently wrong despite this ambiguous local neighborhood, so no single category (novel substructure, confounding neighbors, borderline probability, or descriptor outlier) fits convincingly.",
+  "suggested_fix": "Gather additional labeled analogs of this sulfonated indanedione scaffold to resolve the conflicting neighbor evidence.",
+  "smiles": "CC1(S(=O)(=O)[O-])CC(=O)c2ccccc2C1=O",
+  "failure_type": "false_negative"
+}

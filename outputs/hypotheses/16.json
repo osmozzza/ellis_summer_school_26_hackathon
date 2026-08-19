@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "This coumarin-glycoside natural product triggers none of the structural_alerts, and all five nearest_neighbors are at low similarity (0.339-0.375), uniformly label 0, indicating limited training coverage of this glycosylated-coumarin chemotype.",
+  "suggested_fix": "Add more glycosylated coumarin/natural-product examples to training, spanning both toxic and non-toxic labels.",
+  "smiles": "O=c1ccc2cc(O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)c(O)cc2o1",
+  "failure_type": "false_negative"
+}

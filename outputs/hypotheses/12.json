@@ -1,0 +1,8 @@
+{
+  "category": 6,
+  "confidence": "low",
+  "reasoning": "No structural_alerts fire for this tricyclic chloro-benzazepinone, its descriptors are unremarkable (molecular_weight 312.8, logp 3.26, tpsa 23.55), and the nearest_neighbors give a mixed signal -- four of five are label 0 at low-moderate similarity (0.306-0.393) but the most distant one (0.279) is label 1. None of the provided evidence converges on a clear cause for this confident false negative (predicted_probability 0.037).",
+  "suggested_fix": "Collect additional labeled analogs of this chlorinated tricyclic scaffold to clarify the decision boundary.",
+  "smiles": "CN1C(=O)CN2CCc3ccccc3C2c2cc(Cl)ccc21",
+  "failure_type": "false_negative"
+}

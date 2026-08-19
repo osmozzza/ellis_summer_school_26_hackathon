@@ -1,0 +1,53 @@
+{
+  "smiles": "CC[C@@]1(O)C[C@H](O[C@H]2C[C@H](N(C)C)[C@H](O[C@H]3C[C@H](O)[C@H](O[C@H]4CCC(=O)[C@H](C)O4)[C@H](C)O3)[C@H](C)O2)c2c(cc3c(c2O)C(=O)c2c(O)cccc2C3=O)[C@H]1C(=O)OC",
+  "true_label": 1,
+  "predicted_label": 0,
+  "predicted_probability": 0.204520896077156,
+  "failure_type": "false_negative",
+  "descriptors": {
+    "molecular_weight": 811.88,
+    "logp": 3.16,
+    "tpsa": 217.05,
+    "num_rings": 7,
+    "num_aromatic_rings": 2,
+    "num_h_donors": 4,
+    "num_h_acceptors": 16,
+    "num_rotatable_bonds": 9
+  },
+  "structural_alerts": {
+    "michael_acceptor": false,
+    "epoxide": false,
+    "aromatic_nitro": false,
+    "aromatic_amine": false,
+    "quinone": false,
+    "acyl_halide": false,
+    "hydrazine": false
+  },
+  "nearest_neighbors": [
+    {
+      "smiles": "CC(=O)[C@]1(O)Cc2c(O)c3c(c(O)c2[C@@H](O[C@H]2C[C@H](N)[C@H](O)[C@H](C)O2)C1)C(=O)c1c(O)cccc1C3=O",
+      "label": 1,
+      "similarity": 0.411
+    },
+    {
+      "smiles": "COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1",
+      "label": 1,
+      "similarity": 0.365
+    },
+    {
+      "smiles": "COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(C)=O)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1",
+      "label": 1,
+      "similarity": 0.363
+    },
+    {
+      "smiles": "CC(=O)[C@]1(O)Cc2c(O)c3c(c(O)c2[C@@H](O[C@H]2C[C@H](N)[C@H](O)[C@H](C)O2)C1)C(=O)c1ccccc1C3=O",
+      "label": 1,
+      "similarity": 0.339
+    },
+    {
+      "smiles": "CCCCC(=O)OCC(=O)[C@]1(O)Cc2c(O)c3c(c(O)c2[C@@H](O[C@H]2C[C@H](NC(=O)C(F)(F)F)[C@H](O)[C@H](C)O2)C1)C(=O)c1c(OC)cccc1C3=O",
+      "label": 1,
+      "similarity": 0.336
+    }
+  ]
+}

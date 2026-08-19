@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "high",
+  "reasoning": "All five nearest_neighbors have similarity of only 0.143-0.167, well below the 0.3-0.4 threshold for a reasonable training analog, indicating this tris-aziridinyl phosphine sulfide scaffold is essentially absent from the training set. None of the seven structural_alerts fire even though the three aziridine rings are a classic DNA-alkylating toxicophore, so the model has no alert-based signal either. This combination explains the very confident false negative (predicted_probability 0.0094).",
+  "suggested_fix": "Add an aziridine/alkylating-agent structural alert and augment training data with more aziridinyl-phosphine/nitrogen-mustard-like compounds.",
+  "smiles": "S=P(N1CC1)(N1CC1)N1CC1",
+  "failure_type": "false_negative"
+}

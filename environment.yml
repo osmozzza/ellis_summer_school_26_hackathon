@@ -1,0 +1,9 @@
+name: tox21-agent
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+# After `conda env create -f environment.yml`, run the pip installs in
+# README.md (order matters: CPU-only torch pinned to 2.3.0 first, so
+# dgl's precompiled graphbolt extension has a matching build to link against).

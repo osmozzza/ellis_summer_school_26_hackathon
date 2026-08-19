@@ -1,0 +1,53 @@
+{
+  "smiles": "Cc1cc(O)c2c3c4c(cc(O)c13)C(C)(C)C(=O)c1c(O)cc(O)c(c1-4)C2=O",
+  "true_label": 1,
+  "predicted_label": 0,
+  "predicted_probability": 0.296673446893692,
+  "failure_type": "false_negative",
+  "descriptors": {
+    "molecular_weight": 376.36,
+    "logp": 3.66,
+    "tpsa": 115.06,
+    "num_rings": 5,
+    "num_aromatic_rings": 3,
+    "num_h_donors": 4,
+    "num_h_acceptors": 6,
+    "num_rotatable_bonds": 0
+  },
+  "structural_alerts": {
+    "michael_acceptor": false,
+    "epoxide": false,
+    "aromatic_nitro": false,
+    "aromatic_amine": false,
+    "quinone": false,
+    "acyl_halide": false,
+    "hydrazine": false
+  },
+  "nearest_neighbors": [
+    {
+      "smiles": "Cc1cc(O)c2c(c1)C(=O)c1cc(O)cc(O)c1C2=O",
+      "label": 1,
+      "similarity": 0.292
+    },
+    {
+      "smiles": "O=C1c2ccccc2C(=O)c2c(O)c(O)cc(O)c21",
+      "label": 0,
+      "similarity": 0.277
+    },
+    {
+      "smiles": "Cc1cc(O)c(Cl)cc1C",
+      "label": 0,
+      "similarity": 0.233
+    },
+    {
+      "smiles": "Cc1cc(C2(c3cc(C)c(O)cc3C)OS(=O)(=O)c3ccccc32)c(C)cc1O",
+      "label": 0,
+      "similarity": 0.224
+    },
+    {
+      "smiles": "O=C1c2ccccc2C(=O)c2c(O)ccc(O)c21",
+      "label": 0,
+      "similarity": 0.222
+    }
+  ]
+}

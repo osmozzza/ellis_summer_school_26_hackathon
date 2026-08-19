@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "No structural_alerts fire for this vinyl-sulfonamide, even though the conjugated C=C-SO2-N system is a plausible Michael-acceptor-like electrophile, and all five nearest_neighbors sit at low similarity (0.283-0.311), all label 0. The lack of alert coverage combined with essentially no similar training analog points to a scaffold gap rather than a confounding pattern.",
+  "suggested_fix": "Extend the michael_acceptor alert definition to cover vinylsulfonamide electrophiles and add more examples of this chemotype.",
+  "smiles": "O=C([N-]S(=O)(=O)/C=C/c1ccccc1)c1ccc(F)cc1Cl",
+  "failure_type": "false_negative"
+}

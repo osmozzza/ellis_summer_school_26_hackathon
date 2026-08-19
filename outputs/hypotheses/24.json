@@ -1,0 +1,8 @@
+{
+  "category": 5,
+  "confidence": "medium",
+  "reasoning": "logp of 6.95 is the highest value in the entire evidence set, alongside a molecular_weight of 626.02 driven by extensive iodine/chlorine substitution -- a markedly more lipophilic and halogen-dense profile than the rest of this evidence set. The nearest_neighbors are mixed (two of five, at similarity 0.453 and 0.365, do share the true label of 1), so the descriptor extremity is a more consistent explanation than the neighbor pattern alone.",
+  "suggested_fix": "Add more highly halogenated, high-logP diphenyl-ether/salicylanilide-type compounds to training so extreme lipophilicity does not default to a non-toxic prediction.",
+  "smiles": "O=C(Nc1ccc(Oc2ccc(Cl)cc2)c(Cl)c1)c1cc(I)cc(I)c1O",
+  "failure_type": "false_negative"
+}

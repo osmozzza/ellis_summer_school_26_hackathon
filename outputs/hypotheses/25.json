@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "This macrolactam carries both michael_acceptor and quinone alerts consistent with the true label of 1, but all five nearest_neighbors are at very low similarity (0.185-0.236), all label 0, showing the training set has little coverage of this large fused quinone-macrolactam chemotype despite the correct alerts.",
+  "suggested_fix": "Add more macrolactam/ansamycin-type quinone alkylators to training to back up the existing alerts with real positive examples.",
+  "smiles": "C=CCNC1=C2C[C@@H](C)C[C@H](OC)[C@H](O)[C@@H](C)C=C(C)[C@H](OC(N)=O)[C@@H](OC)C=CC=C(C)C(=O)NC(=CC1=O)C2=O",
+  "failure_type": "false_negative"
+}

@@ -1,0 +1,8 @@
+{
+  "category": 5,
+  "confidence": "medium",
+  "reasoning": "molecular_weight of 811.88 and tpsa of 217.05 are among the most extreme values in the evidence set. Notably, all five nearest_neighbors here share the true label of 1 at moderate similarity (0.336-0.411) -- the local neighborhood evidence actually supports toxicity -- so the size/complexity of the graph itself, rather than confounding neighbor labels, is the more plausible explanation for why the model still predicted negative (predicted_probability 0.205).",
+  "suggested_fix": "Investigate whether the pretrained GNN's message-passing depth/pooling adequately represents very large, complex ring systems like this anthracycline glycoside.",
+  "smiles": "CC[C@@]1(O)C[C@H](O[C@H]2C[C@H](N(C)C)[C@H](O[C@H]3C[C@H](O)[C@H](O[C@H]4CCC(=O)[C@H](C)O4)[C@H](C)O3)[C@H](C)O2)c2c(cc3c(c2O)C(=O)c2c(O)cccc2C3=O)[C@H]1C(=O)OC",
+  "failure_type": "false_negative"
+}

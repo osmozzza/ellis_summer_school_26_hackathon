@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "No structural_alerts fire for this halogenated hydantoin-thiophene-ketone, and all five nearest_neighbors are at low similarity (0.194-0.259), uniformly label 0, indicating limited training representation of this particular heterocyclic combination.",
+  "suggested_fix": "Add more halogenated hydantoin/thiophene-ketone examples spanning both labels to training data.",
+  "smiles": "NC(=O)N1C(=O)C(C(=O)c2cc(Cl)cs2)c2cc(F)c(Cl)cc21",
+  "failure_type": "false_negative"
+}

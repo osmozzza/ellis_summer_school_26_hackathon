@@ -1,0 +1,53 @@
+{
+  "smiles": "COc1ccc(C[C@H](N)C(=O)N[C@@H]2[C@@H](CO)O[C@@H](n3cnc4c(N(C)C)ncnc43)[C@@H]2O)cc1",
+  "true_label": 1,
+  "predicted_label": 0,
+  "predicted_probability": 0.0376586318016052,
+  "failure_type": "false_negative",
+  "descriptors": {
+    "molecular_weight": 471.52,
+    "logp": -0.79,
+    "tpsa": 160.88,
+    "num_rings": 4,
+    "num_aromatic_rings": 3,
+    "num_h_donors": 4,
+    "num_h_acceptors": 10,
+    "num_rotatable_bonds": 8
+  },
+  "structural_alerts": {
+    "michael_acceptor": false,
+    "epoxide": false,
+    "aromatic_nitro": false,
+    "aromatic_amine": false,
+    "quinone": false,
+    "acyl_halide": false,
+    "hydrazine": false
+  },
+  "nearest_neighbors": [
+    {
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O",
+      "label": 0,
+      "similarity": 0.408
+    },
+    {
+      "smiles": "OC[C@H]1O[C@@H](n2cnc3c(O)ncnc32)[C@H](O)[C@@H]1O",
+      "label": 0,
+      "similarity": 0.395
+    },
+    {
+      "smiles": "OC[C@H]1O[C@@H](n2cnc3c(S)ncnc32)[C@H](O)[C@@H]1O",
+      "label": 1,
+      "similarity": 0.39
+    },
+    {
+      "smiles": "COc1nc(N)nc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1O",
+      "label": 0,
+      "similarity": 0.378
+    },
+    {
+      "smiles": "Nc1ncnc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)O)[C@@H](O)[C@H]1O",
+      "label": 0,
+      "similarity": 0.353
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "category": 2,
+  "confidence": "high",
+  "reasoning": "The michael_acceptor alert correctly fires for this bis-enone diarylheptanoid, consistent with the true label of 1, but all five nearest_neighbors -- including the highest similarity value in the entire evidence set (0.629) -- are label 0. This is a clean confounding case: the most similar training analogs of this scaffold are consistently labeled non-toxic, which would strongly pull the model toward the (incorrect) negative prediction (predicted_probability 0.196).",
+  "suggested_fix": "Audit the labels of the highly similar (>0.6 similarity) non-toxic neighbors of this bis-enone scaffold, since they may be actively teaching the model the wrong association for this substructure.",
+  "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+  "failure_type": "false_negative"
+}

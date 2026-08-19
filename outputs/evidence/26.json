@@ -1,0 +1,53 @@
+{
+  "smiles": "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+  "true_label": 1,
+  "predicted_label": 0,
+  "predicted_probability": 0.2111502140760421,
+  "failure_type": "false_negative",
+  "descriptors": {
+    "molecular_weight": 485.95,
+    "logp": 4.39,
+    "tpsa": 88.61,
+    "num_rings": 4,
+    "num_aromatic_rings": 3,
+    "num_h_donors": 2,
+    "num_h_acceptors": 7,
+    "num_rotatable_bonds": 9
+  },
+  "structural_alerts": {
+    "michael_acceptor": true,
+    "epoxide": false,
+    "aromatic_nitro": false,
+    "aromatic_amine": true,
+    "quinone": false,
+    "acyl_halide": false,
+    "hydrazine": false
+  },
+  "nearest_neighbors": [
+    {
+      "smiles": "CN1CCC(Nc2ncc3ncnc(Nc4ccc(F)c(Cl)c4)c3n2)CC1",
+      "label": 1,
+      "similarity": 0.352
+    },
+    {
+      "smiles": "COc1cc(C(C)=O)ccc1OCCCN1CCC(c2noc3cc(F)ccc23)CC1",
+      "label": 0,
+      "similarity": 0.262
+    },
+    {
+      "smiles": "O=S(=O)(O)CCCN1CCOCC1",
+      "label": 0,
+      "similarity": 0.24
+    },
+    {
+      "smiles": "O=C([O-])CCCOc1ccc(Cl)cc1Cl",
+      "label": 0,
+      "similarity": 0.235
+    },
+    {
+      "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+      "label": 0,
+      "similarity": 0.231
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "medium",
+  "reasoning": "Like the related aziridinyl compound elsewhere in this evidence set, all five nearest_neighbors of this cyclotriphosphazene have low similarity (0.286-0.348) and are all label 0, and none of the structural_alerts capture the six aziridine rings, a known alkylating pharmacophore. The model's very low predicted_probability (0.019) is consistent with a scaffold essentially unseen in training.",
+  "suggested_fix": "Add an aziridine-ring structural alert and include more phosphazene/aziridine alkylator examples in training.",
+  "smiles": "C1CN(P2(N3CC3)=NP(N3CC3)(N3CC3)=NP(N3CC3)(N3CC3)=N2)CCO1",
+  "failure_type": "false_negative"
+}

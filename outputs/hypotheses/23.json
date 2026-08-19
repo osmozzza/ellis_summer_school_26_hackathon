@@ -1,0 +1,8 @@
+{
+  "category": 5,
+  "confidence": "high",
+  "reasoning": "logp of -5.88 is by far the most negative value in the entire evidence set (the next lowest is -3.17), reflecting this organometallic antimony-tartrate complex's atypical, highly polar/ionic character, which is far outside the physicochemical range the model likely saw during training. Consistent with this, all five nearest_neighbors are at very low similarity (0.194-0.222), all label 0.",
+  "suggested_fix": "Add more organometallic/inorganic-complex training examples, since this chemotype's physicochemical profile is far outside the typical organic small-molecule range.",
+  "smiles": "O=C([O-])C1O[Sb]2OC(=O)C(O2)C(C(=O)[O-])O[Sb]2OC(=O)C1O2",
+  "failure_type": "false_negative"
+}

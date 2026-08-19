@@ -1,0 +1,8 @@
+{
+  "category": 1,
+  "confidence": "high",
+  "reasoning": "This triglycidyl-isocyanurate-like triepoxide has epoxide=True in structural_alerts, correctly flagging an alkylating toxicophore, yet all five nearest_neighbors sit at low similarity (0.320-0.348) and are all label 0. The alert alone was not enough to overcome the lack of similar training examples, yielding a highly confident false negative (predicted_probability 0.022).",
+  "suggested_fix": "Oversample triepoxide/triglycidyl alkylating agents in training so the epoxide alert is reinforced by similar examples.",
+  "smiles": "O=c1n(CC2CO2)c(=O)n(CC2CO2)c(=O)n1CC1CO1",
+  "failure_type": "false_negative"
+}

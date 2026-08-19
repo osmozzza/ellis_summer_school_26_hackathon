@@ -1,0 +1,8 @@
+{
+  "category": 2,
+  "confidence": "medium",
+  "reasoning": "The epoxide alert correctly fires for this bis-glycidyl ester, but the nearest_neighbor is at a meaningfully higher similarity of 0.515 and is label 0, and the next three (0.343-0.41) are also label 0 -- i.e. the most similar training analogs of this diester/diepoxide motif are consistently non-toxic, which would pull the model's prediction toward the negative class despite the true label of 1.",
+  "suggested_fix": "Re-examine and, if needed, reweight the similar non-toxic epoxide-diester analogs so the model is not systematically pulled toward 'non-toxic' for this substructure.",
+  "smiles": "O=C(OCC1CO1)C1CCCCC1C(=O)OCC1CO1",
+  "failure_type": "false_negative"
+}
